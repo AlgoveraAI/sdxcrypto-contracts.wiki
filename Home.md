@@ -31,7 +31,7 @@ An ERC-1155 contract to mint Creator Passes, which provides a credit subscriptio
 * All tokens are non-transferable. They cannot be sold or transferred freely to another wallet.
 * As an ERC-1155, multiple wallets can hold the same tokenId. So each token we release is like a new subscription tier or promo tool.
 * Each tokenId has it's own price, tokenURI (where the metadata is stored), and mintingActive state.
-* This provides flexibility on the price of future (e.g. more or less 'premium' tokens), and disable minting on specific tokens.
+* This provides flexibility on the price of future (e.g. more or less 'premium') tokens, and disable minting on specific tokens.
 * By default, mint prices are 0. The price of each token must be set using the `setTokenPrice` script (see below).
 * Mints can either be made with or without a signature.
 * Mints made with a signature have custom prices, hence they can be used to giveaway free Creator Pass mints.
