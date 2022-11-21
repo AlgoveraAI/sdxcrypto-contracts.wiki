@@ -8,11 +8,11 @@ An ERC-721 contract to mint art that users generate through the platform.
 * To prevent spam mints made outside the platform, a serverless function generates a unique signature for a user every time they mint.
 * This uses a burner wallet, whose only purpose is to create signatures for this contract.
 
-### To deploy the contract, run:
+### Deploy
 
 `npx hardhat deploy --network goerli --write true --tags community`
 
-### Necessary post-deployment scripts:
+### Post-deployment
 
 1. **Permit users to mint using signatures created by the 'burner wallet':**
 
@@ -38,11 +38,11 @@ An ERC-1155 contract to mint Creator Passes, which provides a credit subscriptio
 * Signatures can be generated and uploaded to firestore from the repo, where users can retrieve them (via the frontend) in order to make their free claim.
 * Mints made without a signature use the default price set for that token (see `setTokenPrice` step below)
 
-### To deploy the contract, run:
+### Deploy
 
 `npx hardhat deploy --network goerli --write true --tags creator`
 
-### Necessary post-deployment scripts:
+### Post-deployment
 
 1. **Permit users to mint using signatures created by our wallet:**
 
