@@ -44,14 +44,18 @@ An ERC-1155 contract to mint Creator Passes, which provides a credit subscriptio
 
 ### Necessary post-deployment scripts:
 
-1. **Set the price of a tokenId:**
+1. **Permit users to mint using signatures created by our wallet:**
+
+`npx hardhat run scripts/creator/addSigner.ts --network goerli`
+
+2. **Set the price of a tokenId:**
 
 `npx hardhat run scripts/creator/setTokenPrice.ts --network goerli`
 
-2. **Set the URI for a particular tokenId**
+3. **Set the URI for a particular tokenId**
 
 `npx hardhat run scripts/creator/setTokenURI.ts --network goerli`
 
-3. **Turn minting on for a particular tokenId (at deployment, it is off)**
+4. **Turn minting on for a particular tokenId (at deployment, it is off)**
 
 `npx hardhat run scripts/creator/toggleMintingActive.ts --network goerli`
